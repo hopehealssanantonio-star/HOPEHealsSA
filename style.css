@@ -489,6 +489,61 @@ body {
     color: var(--color-slate);
 }
 
+.board-intro {
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+    text-align: center;
+}
+
+.board-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 1.5rem;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.board-card {
+    padding: 2rem 1.5rem;
+    background: var(--color-white);
+    border-top: 4px solid var(--color-accent);
+    border-radius: 12px;
+    box-shadow: var(--shadow-md);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.board-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.board-initials {
+    display: flex;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 1.25rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--color-gray-100);
+    color: var(--color-navy);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.board-card h2 {
+    margin-bottom: 0.35rem;
+    color: var(--color-navy);
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+}
+
+.board-card p {
+    color: var(--color-slate);
+}
+
 .coalition-intro {
     text-align: center;
     max-width: 700px;
