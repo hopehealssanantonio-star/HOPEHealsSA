@@ -779,8 +779,17 @@ body {
     margin-top: 1rem;
 }
 
-.giving-method-btn {
+.giving-method-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
     margin-bottom: 1rem;
+}
+
+.giving-method-btn {
+    flex: 1 1 12rem;
+    margin-bottom: 0;
+    text-align: center;
 }
 
 .giving-method-qr {
